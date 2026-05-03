@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "category": "equipment",
+  "group": "goi_tinkerspack:repair_axe",
+  "input": "minecraft:wooden_axe",
+  "material": "minecraft:barrier",
+  "result": {
+    "id": "minecraft:wooden_axe",
+    "components": {
+      "minecraft:damage": 0
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "values": [
+    "#smithed.crafter:block/place",
+    "surgoi.crystal_bench:v0.9.0/block/place",
+    "surgoi.repair_bench:v0.9.0/block/place"
+  ]
+}

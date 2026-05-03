@@ -1,0 +1,6 @@
+{
+  "components": {
+    "minecraft:dyed_color": 3949738
+  },
+  "function": "minecraft:set_components"
+}

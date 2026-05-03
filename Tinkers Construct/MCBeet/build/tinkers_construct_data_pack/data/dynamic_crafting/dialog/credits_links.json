@@ -1,0 +1,68 @@
+{
+  "type": "minecraft:multi_action",
+  "title": [
+    {
+      "text": "Dynamic ",
+      "color": "#FFF000"
+    },
+    {
+      "text": "Crafting",
+      "color": "#FFAA00"
+    },
+    {
+      "text": " - Youly",
+      "color": "white"
+    }
+  ],
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "-= Credits & Links =-",
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": "Thank you for using Dynamic Crafting!\nMade By Youly",
+      "width": 200
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "+------------ Links ------------+",
+        "color": "#75B3FF"
+      }
+    }
+  ],
+  "pause": false,
+  "after_action": "none",
+  "exit_action": {
+    "label": "Back",
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "dynamic_crafting:main"
+    }
+  },
+  "columns": 1,
+  "actions": [
+    {
+      "label": "Modrinth Page",
+      "tooltip": "Click to open",
+      "width": 200,
+      "action": {
+        "type": "minecraft:open_url",
+        "url": "https://modrinth.com/datapack/dynamic-crafting"
+      }
+    },
+    {
+      "label": "Youtube Channel",
+      "tooltip": "Click to open",
+      "width": 200,
+      "action": {
+        "type": "minecraft:open_url",
+        "url": "https://www.youtube.com/@Youly232"
+      }
+    }
+  ]
+}

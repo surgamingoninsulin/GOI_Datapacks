@@ -1,0 +1,33 @@
+{
+  "criteria": {
+    "requirement": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:entity_scores",
+              "entity": "this",
+              "scores": {
+                "timer.data_api.hand_cooldown": {
+                  "min": 1
+                }
+              }
+            }
+          }
+        ],
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": "{item_commands: [{trigger: \"using_item\"}]}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:using_item"
+    }
+  },
+  "rewards": {
+    "function": "data_api:advancement/using_item/custom_data"
+  }
+}

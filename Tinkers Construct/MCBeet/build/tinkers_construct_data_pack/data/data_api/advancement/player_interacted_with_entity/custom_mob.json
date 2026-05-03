@@ -1,0 +1,47 @@
+{
+  "criteria": {
+    "dyes": {
+      "conditions": {
+        "entity": {
+          "nbt": "{Tags: [\"entity.data_api.custom_mob\"]}"
+        },
+        "item": {
+          "items": "#minecraft:dyes"
+        }
+      },
+      "trigger": "minecraft:player_interacted_with_entity"
+    },
+    "name_tag": {
+      "conditions": {
+        "entity": {
+          "nbt": "{Tags: [\"entity.data_api.custom_mob\"]}"
+        },
+        "item": {
+          "items": "minecraft:name_tag"
+        }
+      },
+      "trigger": "minecraft:player_interacted_with_entity"
+    },
+    "water_bucket": {
+      "conditions": {
+        "entity": {
+          "nbt": "{Tags: [\"entity.data_api.custom_mob\"]}"
+        },
+        "item": {
+          "items": "minecraft:water_bucket"
+        }
+      },
+      "trigger": "minecraft:player_interacted_with_entity"
+    }
+  },
+  "requirements": [
+    [
+      "dyes",
+      "name_tag",
+      "water_bucket"
+    ]
+  ],
+  "rewards": {
+    "function": "data_api:advancement/player_interacted_with_entity/custom_mob"
+  }
+}

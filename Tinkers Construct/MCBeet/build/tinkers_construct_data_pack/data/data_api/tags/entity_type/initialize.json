@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:item_frames",
+      "required": false
+    },
+    {
+      "id": "minecraft:item",
+      "required": false
+    },
+    {
+      "id": "minecraft:villager",
+      "required": false
+    }
+  ]
+}

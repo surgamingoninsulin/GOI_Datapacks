@@ -1,0 +1,61 @@
+{
+  "criteria": {
+    "custom_book": {
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:chiseled_bookshelf"
+                ]
+              }
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "predicates": {
+                "minecraft:custom_data": "{book: true}"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:any_block_use"
+    },
+    "taken_book": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:bookshelf_books"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "taken_custom_book": {
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": "{book: true}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "custom_book",
+      "taken_book",
+      "taken_custom_book"
+    ]
+  ],
+  "rewards": {
+    "function": "data_api:advancement/any_block_use/book"
+  }
+}

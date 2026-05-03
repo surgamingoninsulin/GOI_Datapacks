@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:has_owner",
+      "required": false
+    },
+    {
+      "id": "#minecraft:llamas",
+      "required": false
+    },
+    {
+      "id": "#minecraft:mounts",
+      "required": false
+    },
+    {
+      "id": "#minecraft:undead_horses",
+      "required": false
+    }
+  ]
+}

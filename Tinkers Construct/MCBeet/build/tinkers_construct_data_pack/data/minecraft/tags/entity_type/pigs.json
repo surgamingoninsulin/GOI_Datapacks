@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:hoglins",
+      "required": false
+    },
+    {
+      "id": "#minecraft:piglins",
+      "required": false
+    },
+    {
+      "id": "minecraft:pig",
+      "required": false
+    }
+  ]
+}

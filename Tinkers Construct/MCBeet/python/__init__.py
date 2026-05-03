@@ -1,0 +1,1 @@
+"""MCBeet Python package root."""

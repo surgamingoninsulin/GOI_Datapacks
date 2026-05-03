@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:moss_block"
+  ],
+  "result": {
+    "id": "minecraft:test_instance_block",
+    "components": {
+      "minecraft:item_name": {
+        "translate": "goi_tinkerspack.item.moss_ball.name",
+        "fallback": "Moss Ball",
+        "color": "dark_green",
+        "bold": false
+      },
+      "minecraft:custom_data": {
+        "goi_item_type": "modifier",
+        "goi_modifier_type": "moss_ball",
+        "smithed": {
+          "ignore": {
+            "functionality": 1,
+            "crafting": 1
+          }
+        }
+      },
+      "minecraft:item_model": "minecraft:test_instance_block",
+      "minecraft:custom_model_data": {
+        "strings": [
+          "goi_tinkerspack.moss_ball"
+        ]
+      },
+      "minecraft:lore": [
+        {
+          "translate": "goi_tinkerspack.item.moss_ball.lore_1",
+          "fallback": "Collected from scraped moss."
+        }
+      ]
+    }
+  }
+}

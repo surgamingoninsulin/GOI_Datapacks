@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "activate_machine": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:stick"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "slimefun:player/on_activator_use"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "goi_tinkerspack.bone_axe_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_axe_head"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/comparator"
+    }
+  }
+}

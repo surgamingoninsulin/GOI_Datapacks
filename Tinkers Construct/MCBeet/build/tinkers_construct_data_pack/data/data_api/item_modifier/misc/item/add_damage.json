@@ -1,0 +1,9 @@
+{
+  "add": true,
+  "damage": {
+    "path": "set_damage.value",
+    "storage": "data_api:private",
+    "type": "minecraft:storage"
+  },
+  "function": "minecraft:set_damage"
+}

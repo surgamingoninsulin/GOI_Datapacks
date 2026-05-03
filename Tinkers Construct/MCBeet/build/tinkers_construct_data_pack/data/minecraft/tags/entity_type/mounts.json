@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:horses",
+      "required": false
+    },
+    {
+      "id": "#minecraft:camels",
+      "required": false
+    },
+    {
+      "id": "#minecraft:nautiluses",
+      "required": false
+    },
+    {
+      "id": "minecraft:happy_ghast",
+      "required": false
+    }
+  ]
+}

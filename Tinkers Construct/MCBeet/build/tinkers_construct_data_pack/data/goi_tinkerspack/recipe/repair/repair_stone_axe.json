@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "category": "equipment",
+  "group": "goi_tinkerspack:repair_axe",
+  "input": "minecraft:stone_axe",
+  "material": "minecraft:test_block",
+  "result": {
+    "id": "minecraft:stone_axe",
+    "components": {
+      "minecraft:damage": 0
+    }
+  }
+}

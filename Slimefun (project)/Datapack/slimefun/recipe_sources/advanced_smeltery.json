@@ -1,0 +1,42 @@
+{
+  "machine": "advanced_smeltery",
+  "craft_time": 120,
+  "recipes": [
+    {
+      "id": "aluminum_ingot",
+      "code": 201,
+      "inputs": ["minecraft:sand", "minecraft:clay_ball", "minecraft:coal"],
+      "output_loot": "slimefun:items/aluminum_ingot"
+    },
+    {
+      "id": "brass_ingot",
+      "code": 202,
+      "inputs": ["minecraft:copper_ingot", "minecraft:quartz", "minecraft:coal"],
+      "output_loot": "slimefun:items/brass_ingot"
+    },
+    {
+      "id": "bronze_ingot",
+      "code": 203,
+      "inputs": ["minecraft:copper_ingot", "minecraft:gold_nugget", "minecraft:coal"],
+      "output_loot": "slimefun:items/bronze_ingot"
+    },
+    {
+      "id": "steel_ingot",
+      "code": 204,
+      "inputs": ["minecraft:iron_ingot", "minecraft:coal", "minecraft:blaze_powder"],
+      "output_loot": "slimefun:items/steel_ingot"
+    },
+    {
+      "id": "hardened_glass",
+      "code": 205,
+      "inputs": ["minecraft:sand", "minecraft:blaze_powder", "minecraft:magma_cream"],
+      "output_loot": "slimefun:items/hardened_glass"
+    },
+    {
+      "id": "nether_alloy",
+      "code": 206,
+      "inputs": ["minecraft:nether_brick", "minecraft:quartz", "minecraft:blaze_powder"],
+      "output_loot": "slimefun:items/nether_alloy"
+    }
+  ]
+}

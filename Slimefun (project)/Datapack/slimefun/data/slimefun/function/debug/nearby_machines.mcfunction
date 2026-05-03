@@ -1,0 +1,2 @@
+tellraw @s [{"text":"[Slimefun Debug] ","color":"gold"},{"text":"Nearby machine markers (12 blocks):","color":"yellow"}]
+execute as @e[type=minecraft:marker,tag=sf.machine,distance=..12,sort=nearest] run tellraw @s [{"text":"- Marker state=", "color":"gray"},{"score":{"name":"@s","objective":"sf.state"},"color":"aqua"},{"text":" timer=", "color":"gray"},{"score":{"name":"@s","objective":"sf.timer"},"color":"aqua"}]

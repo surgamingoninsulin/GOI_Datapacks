@@ -1,0 +1,12 @@
+{
+  "goi_tinkerspack.item.wood_tool_binding.name": "Wood Pickaxe Binding",
+  "goi_tinkerspack.item.wood_tool_binding.lore_1": "A simple wood binding for a pickaxe.",
+  "goi_tinkerspack.item.wood_tool_handle.name": "Wood Pickaxe Handle",
+  "goi_tinkerspack.item.wood_tool_handle.lore_1": "A simple wood handle for a pickaxe.",
+  "goi_tinkerspack.item.wood_pickaxe_head_wood_tool_binding_wood_tool_handle.name": "Wood Pickaxe (Head + Binding + Handle)",
+  "goi_tinkerspack.item.moss_ball.name": "Moss Ball",
+  "goi_tinkerspack.item.moss_ball.lore_1": "Collected from scraped moss.",
+  "goi_tinkerspack.item.magic_moss_ball.name": "Magic Moss Ball",
+  "goi_tinkerspack.item.infused_gem.name": "Infused Gem",
+  "goi_tinkerspack.item.viridite_gem.name": "Viridite Gem"
+}

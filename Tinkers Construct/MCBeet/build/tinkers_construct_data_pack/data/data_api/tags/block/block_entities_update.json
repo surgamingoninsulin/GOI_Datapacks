@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#data_api:block_entities",
+      "required": false
+    },
+    {
+      "id": "minecraft:moving_piston",
+      "required": false
+    }
+  ]
+}

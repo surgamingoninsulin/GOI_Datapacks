@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "category": "equipment",
+  "group": "goi_tinkerspack:repair_pickaxe",
+  "input": "minecraft:wooden_pickaxe",
+  "material": "minecraft:test_instance_block",
+  "result": {
+    "id": "minecraft:wooden_pickaxe",
+    "components": {
+      "minecraft:damage": 0
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:desserts",
+      "required": false
+    },
+    {
+      "id": "#minecraft:drinks",
+      "required": false
+    },
+    {
+      "id": "#minecraft:meat",
+      "required": false
+    },
+    {
+      "id": "#minecraft:produce",
+      "required": false
+    },
+    {
+      "id": "#minecraft:soups_and_stews",
+      "required": false
+    },
+    {
+      "id": "minecraft:bread",
+      "required": false
+    }
+  ]
+}

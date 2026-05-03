@@ -1,0 +1,8 @@
+{
+  "values": [
+    "dynamic_crafting:load",
+    "data_api:load",
+    "#load:_private/load",
+    "goi_tinkerspack:load/objectives"
+  ]
+}

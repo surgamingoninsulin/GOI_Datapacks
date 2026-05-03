@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "interaction": {
+      "conditions": {
+        "entity": {
+          "type": "minecraft:interaction"
+        }
+      },
+      "trigger": "minecraft:player_hurt_entity"
+    }
+  },
+  "requirements": [
+    [
+      "interaction"
+    ]
+  ],
+  "rewards": {
+    "function": "data_api:advancement/player_hurt_entity/entities"
+  }
+}

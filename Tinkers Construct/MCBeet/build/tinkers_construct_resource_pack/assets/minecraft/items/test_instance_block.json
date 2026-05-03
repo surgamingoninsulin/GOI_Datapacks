@@ -1,0 +1,82 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "goi_tinkerspack.moss_ball",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/moss_ball"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.magic_moss_ball",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/magic_moss_ball"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.infused_gem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/infused_gem"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.viridite_gem",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/viridite_gem"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wooden_axe_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wooden_axe_head"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wooden_axe_head_left",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wooden_axe_head"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wooden_axe_head_right",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wooden_axe_head"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_repairkit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_repairkit"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_axe_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_axe_head"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_axe_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_axe_head"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/test_instance_block"
+    }
+  }
+}

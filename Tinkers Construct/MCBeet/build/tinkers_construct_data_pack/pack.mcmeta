@@ -1,0 +1,58 @@
+{
+  "id": "goi_tinkerspack_datapack",
+  "pack": {
+    "description": "GOI Tinkerspack Datapack (MC 1.21.11)",
+    "pack_format": 94,
+    "min_format": [
+      94,
+      1
+    ],
+    "max_format": [
+      94,
+      1
+    ]
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "minecraft",
+        "path": "recipe/.*_spear\\.json"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "recipe/.*_sword\\.json"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "recipe/.*_pickaxe\\.json"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "recipe/.*_axe\\.json"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "recipe/.*_shovel\\.json"
+      },
+      {
+        "namespace": "minecraft",
+        "path": "recipe/.*_hoe\\.json"
+      }
+    ]
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "26",
+        "min_format": [
+          101,
+          1
+        ],
+        "max_format": [
+          101,
+          1
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "hurt_entity": {
+      "conditions": {
+        "player": {
+          "nbt": "{SelectedItem: {components: {\"minecraft:custom_data\": {item_commands: [{trigger: \"hurt_entity\"}]}}}}"
+        }
+      },
+      "trigger": "minecraft:player_hurt_entity"
+    }
+  },
+  "requirements": [
+    [
+      "hurt_entity"
+    ]
+  ],
+  "rewards": {
+    "function": "data_api:advancement/player_hurt_entity/custom_data"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "campfires": {
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "#minecraft:campfires"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:item_used_on_block"
+    }
+  },
+  "requirements": [
+    [
+      "campfires"
+    ]
+  ],
+  "rewards": {
+    "function": "data_api:advancement/item_used_on_block/blocks"
+  }
+}

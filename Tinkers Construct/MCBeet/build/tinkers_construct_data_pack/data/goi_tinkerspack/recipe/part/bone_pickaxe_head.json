@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "@@@",
+    " P "
+  ],
+  "key": {
+    "@": "minecraft:bone",
+    "P": "minecraft:barrier"
+  },
+  "result": {
+    "id": "minecraft:dropper",
+    "components": {
+      "minecraft:item_name": {
+        "translate": "goi_tinkerspack.item.bone_pickaxe_head.name",
+        "fallback": "Bone Pickaxe Head",
+        "color": "white",
+        "bold": false
+      },
+      "minecraft:enchantment_glint_override": false,
+      "minecraft:rarity": "common",
+      "minecraft:max_stack_size": 64,
+      "minecraft:custom_data": {
+        "goi_item_type": "tool_part",
+        "goi_tool_type": "pickaxe",
+        "goi_part_type": "head",
+        "goi_material": "bone",
+        "smithed": {
+          "ignore": {
+            "functionality": 1,
+            "crafting": 1
+          }
+        }
+      },
+      "minecraft:item_model": "minecraft:dropper",
+      "minecraft:custom_model_data": {
+        "strings": [
+          "goi_tinkerspack.bone_pickaxe_head"
+        ]
+      },
+      "minecraft:lore": [
+        {
+          "translate": "goi_tinkerspack.item.bone_pickaxe_head.lore_1",
+          "fallback": "A simple bone head for a pickaxe."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "tell_priority": {
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:reference",
+            "name": "data_api:misc/objective/tell_priority"
+          }
+        ]
+      },
+      "trigger": "minecraft:any_block_use"
+    }
+  },
+  "requirements": [
+    [
+      "tell_priority"
+    ]
+  ],
+  "rewards": {
+    "function": "data_api:advancement/default_block_use/objective"
+  }
+}

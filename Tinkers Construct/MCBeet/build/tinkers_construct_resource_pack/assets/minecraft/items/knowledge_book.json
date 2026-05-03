@@ -1,0 +1,390 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "goi_tinkerspack.wood_pickaxe_head_wood_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_pickaxe_head_wood_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wood_pickaxe_head_wood_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_pickaxe_head_wood_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wood_pickaxe_head_wood_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_pickaxe_head_wood_tool_binding_bone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wood_pickaxe_head_stone_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_pickaxe_head_stone_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wood_pickaxe_head_stone_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_pickaxe_head_stone_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wood_pickaxe_head_stone_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_pickaxe_head_stone_tool_binding_bone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wood_pickaxe_head_bone_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_pickaxe_head_bone_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wood_pickaxe_head_bone_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_pickaxe_head_bone_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wood_pickaxe_head_bone_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_pickaxe_head_bone_tool_binding_bone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_pickaxe_head_wood_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_pickaxe_head_wood_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_pickaxe_head_wood_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_pickaxe_head_wood_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_pickaxe_head_wood_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_pickaxe_head_wood_tool_binding_bone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_pickaxe_head_stone_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_pickaxe_head_stone_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_pickaxe_head_stone_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_pickaxe_head_stone_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_pickaxe_head_stone_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_pickaxe_head_stone_tool_binding_bone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_pickaxe_head_bone_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_pickaxe_head_bone_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_pickaxe_head_bone_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_pickaxe_head_bone_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_pickaxe_head_bone_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_pickaxe_head_bone_tool_binding_bone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_pickaxe_head_wood_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_pickaxe_head_wood_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_pickaxe_head_wood_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_pickaxe_head_wood_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_pickaxe_head_wood_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_pickaxe_head_wood_tool_binding_bone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_pickaxe_head_stone_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_pickaxe_head_stone_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_pickaxe_head_stone_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_pickaxe_head_stone_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_pickaxe_head_stone_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_pickaxe_head_stone_tool_binding_bone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_pickaxe_head_bone_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_pickaxe_head_bone_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_pickaxe_head_bone_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_pickaxe_head_bone_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_pickaxe_head_bone_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_pickaxe_head_bone_tool_binding_bone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wood_axe_head_wood_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_axe_head_wood_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wood_axe_head_wood_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_axe_head_wood_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wood_axe_head_wood_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_axe_head_wood_tool_binding_bone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wood_axe_head_stone_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_axe_head_stone_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wood_axe_head_stone_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_axe_head_stone_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wood_axe_head_stone_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_axe_head_stone_tool_binding_bone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wood_axe_head_bone_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_axe_head_bone_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wood_axe_head_bone_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_axe_head_bone_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wood_axe_head_bone_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wood_axe_head_bone_tool_binding_bone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_axe_head_wood_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_axe_head_wood_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_axe_head_wood_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_axe_head_wood_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_axe_head_wood_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_axe_head_wood_tool_binding_bone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_axe_head_stone_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_axe_head_stone_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_axe_head_stone_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_axe_head_stone_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_axe_head_stone_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_axe_head_stone_tool_binding_bone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_axe_head_bone_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_axe_head_bone_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_axe_head_bone_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_axe_head_bone_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_axe_head_bone_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_axe_head_bone_tool_binding_bone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_axe_head_wood_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_axe_head_wood_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_axe_head_wood_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_axe_head_wood_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_axe_head_wood_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_axe_head_wood_tool_binding_bone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_axe_head_stone_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_axe_head_stone_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_axe_head_stone_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_axe_head_stone_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_axe_head_stone_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_axe_head_stone_tool_binding_bone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_axe_head_bone_tool_binding_wood_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_axe_head_bone_tool_binding_wood_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_axe_head_bone_tool_binding_stone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_axe_head_bone_tool_binding_stone_tool_handle"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_axe_head_bone_tool_binding_bone_tool_handle",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_axe_head_bone_tool_binding_bone_tool_handle"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/knowledge_book"
+    }
+  }
+}

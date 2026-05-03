@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "goi_tinkerspack:item/pickaxe/stone_pickaxe_wood_binding_wood_handle"
+  }
+}

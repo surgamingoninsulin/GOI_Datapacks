@@ -1,0 +1,55 @@
+{
+  "type": "minecraft:multi_action",
+  "external_title": [
+    {
+      "text": "Dynamic ",
+      "color": "#FFF000"
+    },
+    {
+      "text": "Crafting",
+      "color": "#FFAA00"
+    }
+  ],
+  "title": [
+    {
+      "text": "Dynamic ",
+      "color": "#FFF000"
+    },
+    {
+      "text": "Crafting",
+      "color": "#FFAA00"
+    },
+    {
+      "text": " - Youly",
+      "color": "white"
+    }
+  ],
+  "body": {
+    "type": "minecraft:plain_message",
+    "contents": "Use interactive visual slots on crafting tables to craft everything!",
+    "width": 200
+  },
+  "pause": false,
+  "after_action": "none",
+  "columns": 1,
+  "actions": [
+    {
+      "label": "Open Config",
+      "tooltip": "Click to view or edit config",
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger dynamic_crafting.config"
+      }
+    },
+    {
+      "label": "Credits & Links",
+      "tooltip": "Click to open",
+      "width": 200,
+      "action": {
+        "type": "minecraft:show_dialog",
+        "dialog": "dynamic_crafting:credits_links"
+      }
+    }
+  ]
+}

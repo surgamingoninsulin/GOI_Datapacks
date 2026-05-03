@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:block/gray_shulker_box",
+    "description": "",
+    "icon": {
+      "id": "minecraft:knowledge_book"
+    },
+    "show_toast": false,
+    "title": {
+      "fallback": "Installed Datapacks",
+      "translate": "advancement.minecraft.installed_datapacks"
+    }
+  }
+}

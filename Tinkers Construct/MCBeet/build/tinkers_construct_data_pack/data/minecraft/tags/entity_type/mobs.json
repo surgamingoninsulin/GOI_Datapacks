@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:overworld",
+      "required": false
+    },
+    {
+      "id": "#minecraft:the_end",
+      "required": false
+    },
+    {
+      "id": "#minecraft:the_nether",
+      "required": false
+    },
+    {
+      "id": "minecraft:mannequin",
+      "required": false
+    }
+  ]
+}

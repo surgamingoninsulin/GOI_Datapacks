@@ -1,0 +1,106 @@
+[
+  {
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/amethyst"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0909
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/copper"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0909
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/diamond"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0909
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/emerald"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0909
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/gold"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0909
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/iron"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0909
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/lapis"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0909
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/netherite"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0909
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/quartz"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0909
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/redstone"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0909
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/resin"
+  }
+]

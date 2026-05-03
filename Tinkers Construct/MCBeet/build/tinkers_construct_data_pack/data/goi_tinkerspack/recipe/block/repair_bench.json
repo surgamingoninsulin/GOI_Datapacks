@@ -1,0 +1,58 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CBC",
+    "B#B",
+    "PPP"
+  ],
+  "key": {
+    "C": "minecraft:cobblestone",
+    "B": "minecraft:barrier",
+    "#": "minecraft:crafting_table",
+    "P": "#minecraft:planks"
+  },
+  "result": {
+    "id": "minecraft:furnace",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": {
+        "translate": "block.surgoi.repair_bench",
+        "fallback": "Repair Bench",
+        "italic": false
+      },
+      "minecraft:item_model": "surgoi.repair_bench:table",
+      "minecraft:rarity": "common",
+      "minecraft:container": [
+        {
+          "slot": 0,
+          "item": {
+            "id": "minecraft:stone",
+            "count": 1,
+            "components": {
+              "minecraft:item_model": "surgoi.repair_bench:table",
+              "minecraft:custom_data": {
+                "goi_bench_type": "repair",
+                "smithed": {
+                  "block": {
+                    "id": "surgoi:repair_bench"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "minecraft:custom_data": {
+        "smithed": {
+          "id": "surgoi:repair_bench"
+        }
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:container"
+        ]
+      }
+    }
+  }
+}

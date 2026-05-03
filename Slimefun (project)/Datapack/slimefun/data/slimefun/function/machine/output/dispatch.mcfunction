@@ -1,0 +1,12 @@
+execute if score #sf.out sf.state matches 101 run function slimefun:machine/output/reinforced_alloy_ingot
+execute if score #sf.out sf.state matches 102 run function slimefun:machine/output/steel_plate
+execute if score #sf.out sf.state matches 103 run function slimefun:machine/output/basic_circuit_board
+execute if score #sf.out sf.state matches 104 run function slimefun:machine/output/bronze_plate
+execute if score #sf.out sf.state matches 105 run function slimefun:machine/output/carbon_chunk
+execute if score #sf.out sf.state matches 106 run function slimefun:machine/output/machine_core
+execute if score #sf.out sf.state matches 201 run function slimefun:machine/output/aluminum_ingot
+execute if score #sf.out sf.state matches 202 run function slimefun:machine/output/brass_ingot
+execute if score #sf.out sf.state matches 203 run function slimefun:machine/output/bronze_ingot
+execute if score #sf.out sf.state matches 204 run function slimefun:machine/output/steel_ingot
+execute if score #sf.out sf.state matches 205 run function slimefun:machine/output/hardened_glass
+execute if score #sf.out sf.state matches 206 run function slimefun:machine/output/nether_alloy

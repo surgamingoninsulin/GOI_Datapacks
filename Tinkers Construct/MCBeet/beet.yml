@@ -1,0 +1,31 @@
+name: Tinkers Construct
+output: build
+meta:
+  log_level:
+    level: INFO
+  find_replace:
+    substitute:
+      - find: "__GOI_NOOP__"
+        replace: "__GOI_NOOP__"
+  rename_files:
+    resource_pack: []
+    data_pack: []
+  prism_deploy:
+    minecraft_root: C:\Users\FransWeerwag\AppData\Roaming\PrismLauncher\instances\1.21.11\minecraft
+    # Optional: set a specific world name or absolute path.
+    # world: MyWorld
+  # Optional (debug): this plugin always throws when enabled in pipeline.
+  # error_message:
+  #   message: "Build stopped by beet.contrib.error_message"
+pipeline:
+  - beet.contrib.log_level
+  - beet.contrib.unknown_files
+  - beet.contrib.find_replace
+  - beet.contrib.rename_files
+  - beet.contrib.relative_function_path
+  - lectern
+  - mecha
+  - python.project.generate
+  - python.deploy_prism.deploy_prism
+  - beet.contrib.format_json
+  - beet.contrib.strip_final_newlines

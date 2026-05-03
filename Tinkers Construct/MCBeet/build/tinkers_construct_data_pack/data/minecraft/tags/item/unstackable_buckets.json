@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:fish_buckets",
+      "required": false
+    },
+    {
+      "id": "minecraft:lava_bucket",
+      "required": false
+    },
+    {
+      "id": "minecraft:milk_bucket",
+      "required": false
+    },
+    {
+      "id": "minecraft:powdered_snow_bucket",
+      "required": false
+    },
+    {
+      "id": "minecraft:water_bucket",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "description": {
+    "translate": "enchantment.goi_tinkerspack.unbreakable",
+    "fallback": "Unbreakable"
+  },
+  "supported_items": "#minecraft:enchantable/durability",
+  "primary_items": "#minecraft:enchantable/durability",
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 25,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 45,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 12,
+  "slots": [
+    "mainhand"
+  ],
+  "effects": {}
+}

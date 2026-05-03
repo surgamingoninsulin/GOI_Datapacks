@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:nautiluses",
+      "required": false
+    },
+    {
+      "id": "#minecraft:squids",
+      "required": false
+    }
+  ]
+}

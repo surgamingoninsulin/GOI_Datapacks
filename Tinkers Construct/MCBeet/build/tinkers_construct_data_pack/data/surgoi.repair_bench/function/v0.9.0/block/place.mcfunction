@@ -1,0 +1,1 @@
+execute if data storage smithed.custom_block:main {blockApi:{id:"surgoi:repair_bench"}} run function surgoi.repair_bench:v0.9.0/block/table/place

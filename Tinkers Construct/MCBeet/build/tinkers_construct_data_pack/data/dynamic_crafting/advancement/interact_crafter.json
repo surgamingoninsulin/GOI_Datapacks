@@ -1,0 +1,18 @@
+{
+  "criteria": {
+    "interact_crafter": {
+      "trigger": "minecraft:default_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:block_state_property",
+            "block": "minecraft:crafter"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "function": "dynamic_crafting:player/interact/crafter"
+  }
+}

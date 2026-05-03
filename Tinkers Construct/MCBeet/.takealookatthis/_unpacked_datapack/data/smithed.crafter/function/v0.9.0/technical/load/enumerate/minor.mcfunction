@@ -1,0 +1,2 @@
+execute if score #smithed.crafter.minor load.status matches ..9 unless score #smithed.crafter.minor load.status matches 9 run function smithed.crafter:v0.9.0/technical/load/enumerate/set_version
+execute unless score #smithed.crafter.set load.status matches 1 if score #smithed.crafter.minor load.status matches ..9 if score #smithed.crafter.minor load.status matches 9 run function smithed.crafter:v0.9.0/technical/load/enumerate/patch

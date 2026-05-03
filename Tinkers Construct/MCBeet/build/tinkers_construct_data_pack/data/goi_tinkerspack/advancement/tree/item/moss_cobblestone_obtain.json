@@ -1,0 +1,15 @@
+{
+  "parent": "goi_tinkerspack:tree/root",
+  "criteria": {
+    "get_universal_blueprint": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:mossy_cobblestone"
+          }
+        ]
+      }
+    }
+  }
+}

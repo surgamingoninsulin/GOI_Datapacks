@@ -1,0 +1,14 @@
+[
+  {
+    "function": "minecraft:set_components",
+    "components": {
+      "minecraft:damage": 0,
+      "minecraft:enchantments": {
+        "goi_tinkerspack:mossball_lock": 1
+      },
+      "minecraft:custom_data": {
+        "goi_modifier_magic_moss_ball": 1
+      }
+    }
+  }
+]

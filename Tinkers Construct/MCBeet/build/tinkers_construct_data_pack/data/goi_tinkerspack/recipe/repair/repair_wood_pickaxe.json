@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "category": "equipment",
+  "group": "goi_tinkerspack:repair_pickaxe",
+  "input": "minecraft:stone_pickaxe",
+  "material": "minecraft:barrier",
+  "result": {
+    "id": "minecraft:stone_pickaxe",
+    "components": {
+      "minecraft:damage": 0
+    }
+  }
+}

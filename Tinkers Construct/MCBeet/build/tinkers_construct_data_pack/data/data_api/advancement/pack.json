@@ -1,0 +1,23 @@
+{
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "fallback": "Tools to aid in datapack creation",
+      "translate": "pack.data_api.description"
+    },
+    "icon": {
+      "id": "minecraft:book"
+    },
+    "show_toast": false,
+    "title": {
+      "fallback": "Data API",
+      "translate": "pack.data_api"
+    }
+  },
+  "parent": "global:genmode"
+}

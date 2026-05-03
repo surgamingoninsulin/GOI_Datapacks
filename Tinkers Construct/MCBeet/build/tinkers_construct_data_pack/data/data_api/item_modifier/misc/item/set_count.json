@@ -1,0 +1,8 @@
+{
+  "count": {
+    "path": "set_count.value",
+    "storage": "data_api:private",
+    "type": "minecraft:storage"
+  },
+  "function": "minecraft:set_count"
+}

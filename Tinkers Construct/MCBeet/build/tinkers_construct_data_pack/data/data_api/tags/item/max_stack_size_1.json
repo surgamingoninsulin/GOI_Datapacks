@@ -1,0 +1,73 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:banner_patterns",
+      "required": false
+    },
+    {
+      "id": "#minecraft:beds",
+      "required": false
+    },
+    {
+      "id": "#minecraft:boats",
+      "required": false
+    },
+    {
+      "id": "#minecraft:bundles",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/durability",
+      "required": false
+    },
+    {
+      "id": "#minecraft:harnesses",
+      "required": false
+    },
+    {
+      "id": "#minecraft:minecarts",
+      "required": false
+    },
+    {
+      "id": "#minecraft:music_discs",
+      "required": false
+    },
+    {
+      "id": "#minecraft:horse_equippable",
+      "required": false
+    },
+    {
+      "id": "#minecraft:potions",
+      "required": false
+    },
+    {
+      "id": "#minecraft:shulker_boxes",
+      "required": false
+    },
+    {
+      "id": "#minecraft:soups_and_stews",
+      "required": false
+    },
+    {
+      "id": "#minecraft:unstackable_buckets",
+      "required": false
+    },
+    {
+      "id": "minecraft:cake",
+      "required": false
+    },
+    {
+      "id": "minecraft:enchanted_book",
+      "required": false
+    },
+    {
+      "id": "minecraft:goat_horn",
+      "required": false
+    },
+    {
+      "id": "minecraft:wolf_armor",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "#C#",
+    "PPP"
+  ],
+  "key": {
+    "#": "minecraft:amethyst_shard",
+    "C": "minecraft:crafting_table",
+    "P": "#minecraft:planks"
+  },
+  "result": {
+    "id": "minecraft:furnace",
+    "count": 1,
+    "components": {
+      "minecraft:item_name": {
+        "translate": "block.surgoi.crystal_bench",
+        "italic": false
+      },
+      "minecraft:item_model": "surgoi.crystal_bench:table",
+      "minecraft:rarity": "common",
+      "minecraft:container": [
+        {
+          "slot": 0,
+          "item": {
+            "id": "minecraft:stone",
+            "count": 1,
+            "components": {
+              "minecraft:item_model": "surgoi.crystal_bench:table",
+              "minecraft:custom_data": {
+                "goi_bench_type": "crystal",
+                "smithed": {
+                  "block": {
+                    "id": "surgoi:crystal_bench"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "minecraft:custom_data": {
+        "smithed": {
+          "id": "surgoi:crystal_bench"
+        }
+      },
+      "minecraft:tooltip_display": {
+        "hidden_components": [
+          "minecraft:container"
+        ]
+      }
+    }
+  }
+}

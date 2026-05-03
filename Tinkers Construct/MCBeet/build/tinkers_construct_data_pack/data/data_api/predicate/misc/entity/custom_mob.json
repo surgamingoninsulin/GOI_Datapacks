@@ -1,0 +1,7 @@
+{
+  "condition": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "nbt": "{item: {components: {\"minecraft:custom_data\": {custom_entity_data: {}}}}}"
+  }
+}

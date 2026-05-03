@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "consumed_item": {
+      "conditions": {
+        "item": {
+          "predicates": {
+            "minecraft:custom_data": "{item_commands: [{trigger: \"consumed_item\"}]}"
+          }
+        }
+      },
+      "trigger": "minecraft:consume_item"
+    }
+  },
+  "requirements": [
+    [
+      "consumed_item"
+    ]
+  ],
+  "rewards": {
+    "function": "data_api:advancement/consume_item/item_commands"
+  }
+}

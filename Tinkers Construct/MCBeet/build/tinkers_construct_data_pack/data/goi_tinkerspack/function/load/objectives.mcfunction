@@ -1,0 +1,1 @@
+scoreboard objectives add goi_debug dummy

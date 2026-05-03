@@ -1,0 +1,217 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:pottery_sherds",
+      "required": false
+    },
+    {
+      "id": "minecraft:bolt_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "minecraft:chainmail_boots",
+      "required": false
+    },
+    {
+      "id": "minecraft:chainmail_chestplate",
+      "required": false
+    },
+    {
+      "id": "minecraft:chainmail_helmet",
+      "required": false
+    },
+    {
+      "id": "minecraft:chainmail_leggings",
+      "required": false
+    },
+    {
+      "id": "minecraft:coast_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "minecraft:conduit",
+      "required": false
+    },
+    {
+      "id": "minecraft:creeper_banner_pattern",
+      "required": false
+    },
+    {
+      "id": "minecraft:creeper_head",
+      "required": false
+    },
+    {
+      "id": "minecraft:disc_fragment_5",
+      "required": false
+    },
+    {
+      "id": "minecraft:dune_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "minecraft:echo_shard",
+      "required": false
+    },
+    {
+      "id": "minecraft:experience_bottle",
+      "required": false
+    },
+    {
+      "id": "minecraft:flow_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "minecraft:goat_horn",
+      "required": false
+    },
+    {
+      "id": "minecraft:heart_of_the_sea",
+      "required": false
+    },
+    {
+      "id": "minecraft:host_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_5",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_11",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_13",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_blcks",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_cat",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_chirp",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_creator_music_box",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_far",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_mall",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_mellohi",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_precipice",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_relic",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_stal",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_strad",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_tears",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_wait",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_ward",
+      "required": false
+    },
+    {
+      "id": "minecraft:nautilus_shell",
+      "required": false
+    },
+    {
+      "id": "minecraft:netherite_upgrade_smithing_template",
+      "required": false
+    },
+    {
+      "id": "minecraft:ominous_bottle",
+      "required": false
+    },
+    {
+      "id": "minecraft:piglin_head",
+      "required": false
+    },
+    {
+      "id": "minecraft:player_head",
+      "required": false
+    },
+    {
+      "id": "minecraft:raiser_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "minecraft:recovery_compass",
+      "required": false
+    },
+    {
+      "id": "minecraft:rib_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "minecraft:sentry_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "minecraft:shaper_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "minecraft:sniffer_egg",
+      "required": false
+    },
+    {
+      "id": "minecraft:snout_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "minecraft:snout_banner_pattern",
+      "required": false
+    },
+    {
+      "id": "minecraft:tide_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "minecraft:totem_of_undying",
+      "required": false
+    },
+    {
+      "id": "minecraft:wayfinder_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "minecraft:wild_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "minecraft:zombie_head",
+      "required": false
+    }
+  ]
+}

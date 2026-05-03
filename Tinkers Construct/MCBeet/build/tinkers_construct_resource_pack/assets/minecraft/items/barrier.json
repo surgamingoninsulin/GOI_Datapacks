@@ -1,0 +1,40 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "goi_tinkerspack.universal_blueprint",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/universal_blueprint"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.wooden_repairkit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/wooden_repairkit"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.stone_repairkit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/stone_repairkit"
+        }
+      },
+      {
+        "when": "goi_tinkerspack.bone_repairkit",
+        "model": {
+          "type": "minecraft:model",
+          "model": "goi_tinkerspack:item/bone_repairkit"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/barrier"
+    }
+  }
+}

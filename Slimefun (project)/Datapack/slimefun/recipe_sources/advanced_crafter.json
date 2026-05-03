@@ -1,0 +1,42 @@
+{
+  "machine": "advanced_crafter",
+  "craft_time": 80,
+  "recipes": [
+    {
+      "id": "reinforced_alloy_ingot",
+      "code": 101,
+      "inputs": ["minecraft:iron_ingot", "minecraft:redstone", "minecraft:flint"],
+      "output_loot": "slimefun:items/reinforced_alloy_ingot"
+    },
+    {
+      "id": "steel_plate",
+      "code": 102,
+      "inputs": ["minecraft:iron_ingot", "minecraft:coal", "minecraft:smooth_stone"],
+      "output_loot": "slimefun:items/steel_plate"
+    },
+    {
+      "id": "basic_circuit_board",
+      "code": 103,
+      "inputs": ["minecraft:paper", "minecraft:redstone", "minecraft:copper_ingot"],
+      "output_loot": "slimefun:items/basic_circuit_board"
+    },
+    {
+      "id": "bronze_plate",
+      "code": 104,
+      "inputs": ["minecraft:copper_ingot", "minecraft:gold_nugget", "minecraft:smooth_stone"],
+      "output_loot": "slimefun:items/bronze_plate"
+    },
+    {
+      "id": "carbon_chunk",
+      "code": 105,
+      "inputs": ["minecraft:coal", "minecraft:flint", "minecraft:quartz"],
+      "output_loot": "slimefun:items/carbon_chunk"
+    },
+    {
+      "id": "machine_core",
+      "code": 106,
+      "inputs": ["minecraft:iron_ingot", "minecraft:quartz", "minecraft:redstone"],
+      "output_loot": "slimefun:items/machine_core"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "condition": "minecraft:inverted",
+    "term": {
+      "condition": "minecraft:location_check",
+      "offsetY": -1,
+      "predicate": {
+        "block": {
+          "blocks": "minecraft:hopper",
+          "state": {
+            "enabled": "true"
+          }
+        }
+      }
+    }
+  },
+  {
+    "condition": "minecraft:location_check",
+    "predicate": {
+      "block": {
+        "blocks": "minecraft:composter",
+        "state": {
+          "level": "8"
+        }
+      }
+    }
+  }
+]

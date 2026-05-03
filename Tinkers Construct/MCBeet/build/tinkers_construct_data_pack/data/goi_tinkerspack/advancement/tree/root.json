@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "root": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:block/oak_planks",
+    "description": {
+      "translate": "goi_tinkerspack.advancement.root.description",
+      "fallback": "Tinkers Construct in a datapack to fit in vanilla"
+    },
+    "icon": {
+      "id": "minecraft:barrier",
+      "count": 1,
+      "components": {
+        "minecraft:custom_model_data": {
+          "strings": [
+            "goi_tinkerspack.universal_blueprint"
+          ]
+        }
+      }
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "goi_tinkerspack.advancement.root.title",
+      "fallback": "Tinkers Construct"
+    }
+  }
+}

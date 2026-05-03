@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:display_entities",
+      "required": false
+    },
+    {
+      "id": "minecraft:area_effect_cloud",
+      "required": false
+    },
+    {
+      "id": "minecraft:interaction",
+      "required": false
+    },
+    {
+      "id": "minecraft:marker",
+      "required": false
+    }
+  ]
+}

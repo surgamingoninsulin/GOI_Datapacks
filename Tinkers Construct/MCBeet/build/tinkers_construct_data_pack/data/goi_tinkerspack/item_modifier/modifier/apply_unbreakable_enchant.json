@@ -1,0 +1,13 @@
+[
+  {
+    "function": "minecraft:set_components",
+    "components": {
+      "minecraft:damage": 0,
+      "minecraft:enchantments": {
+        "goi_tinkerspack:tinkers_lock": 1,
+        "goi_tinkerspack:broken_state": 1,
+        "goi_tinkerspack:unbreakable": 1
+      }
+    }
+  }
+]

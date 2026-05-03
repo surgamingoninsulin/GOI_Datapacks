@@ -1,0 +1,8 @@
+{
+  "values": [
+    "dynamic_crafting:main",
+    "data_api:tick",
+    "goi_tinkerspack:tick/broken_state",
+    "goi_tinkerspack:tick/unbreakable"
+  ]
+}

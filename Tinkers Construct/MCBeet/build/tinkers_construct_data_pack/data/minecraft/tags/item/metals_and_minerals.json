@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:amethyst_blocks",
+      "required": false
+    },
+    {
+      "id": "#minecraft:gems",
+      "required": false
+    },
+    {
+      "id": "#minecraft:ingots",
+      "required": false
+    },
+    {
+      "id": "#minecraft:nuggets",
+      "required": false
+    },
+    {
+      "id": "#minecraft:raw_ores",
+      "required": false
+    },
+    {
+      "id": "minecraft:ancient_debris",
+      "required": false
+    },
+    {
+      "id": "minecraft:coal",
+      "required": false
+    },
+    {
+      "id": "minecraft:netherite_scrap",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "goi_tinkerspack:tree/material/wood",
+  "criteria": {
+    "get_wood_tool_handle": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:structure_block",
+            "components": {
+              "minecraft:custom_data": {
+                "goi_item_type": "tool_part",
+                "goi_tool_type": "pickaxe",
+                "goi_part_type": "handle",
+                "goi_material": "wood"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

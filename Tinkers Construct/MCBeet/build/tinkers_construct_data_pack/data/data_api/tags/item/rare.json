@@ -1,0 +1,73 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:beacon",
+      "required": false
+    },
+    {
+      "id": "minecraft:enchanted_golden_apple",
+      "required": false
+    },
+    {
+      "id": "minecraft:eye_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "minecraft:flow_banner_pattern",
+      "required": false
+    },
+    {
+      "id": "minecraft:guster_banner_pattern",
+      "required": false
+    },
+    {
+      "id": "minecraft:mojang_banner_pattern",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_creator",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_lava_chicken",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_otherside",
+      "required": false
+    },
+    {
+      "id": "minecraft:music_disc_pigstep",
+      "required": false
+    },
+    {
+      "id": "minecraft:nether_star",
+      "required": false
+    },
+    {
+      "id": "minecraft:skull_banner_pattern",
+      "required": false
+    },
+    {
+      "id": "minecraft:spire_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "minecraft:trident",
+      "required": false
+    },
+    {
+      "id": "minecraft:ward_armor_trim_smithing_template",
+      "required": false
+    },
+    {
+      "id": "minecraft:wither_skeleton_skull",
+      "required": false
+    },
+    {
+      "id": "minecraft:vex_armor_trim_smithing_template",
+      "required": false
+    }
+  ]
+}

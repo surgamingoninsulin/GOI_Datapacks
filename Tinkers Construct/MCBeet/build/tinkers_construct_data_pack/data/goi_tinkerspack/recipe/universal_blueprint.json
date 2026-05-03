@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:blue_dye",
+    "minecraft:paper"
+  ],
+  "result": {
+    "id": "minecraft:barrier",
+    "components": {
+      "minecraft:item_name": {
+        "translate": "goi_tinkerspack.item.universal_blueprint.name",
+        "fallback": "Universal Blueprint",
+        "color": "white",
+        "bold": false
+      },
+      "minecraft:enchantment_glint_override": false,
+      "minecraft:custom_data": {
+        "goi_item_type": "blueprint",
+        "goi_blueprint_type": "universal",
+        "smithed": {
+          "ignore": {
+            "functionality": 1,
+            "crafting": 1
+          }
+        }
+      },
+      "minecraft:item_model": "minecraft:barrier",
+      "minecraft:custom_model_data": {
+        "strings": [
+          "goi_tinkerspack.universal_blueprint"
+        ]
+      },
+      "minecraft:lore": [
+        {
+          "translate": "goi_tinkerspack.item.universal_blueprint.lore_1",
+          "fallback": "A strange blue paper i could write on it."
+        }
+      ]
+    }
+  }
+}

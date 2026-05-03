@@ -1,0 +1,88 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "goi_tinkerspack:stone_axe",
+  "pattern": [
+    "H",
+    "B",
+    "#"
+  ],
+  "key": {
+    "H": "minecraft:repeater",
+    "B": "minecraft:observer",
+    "#": "minecraft:end_rod"
+  },
+  "result": {
+    "id": "minecraft:stone_axe",
+    "components": {
+      "minecraft:item_name": {
+        "translate": "goi_tinkerspack.item.stone_axe_head_stone_tool_binding_stone_tool_handle.name",
+        "fallback": "Axe (Stone axe head, Stone tool binding, Stone tool handle)",
+        "color": "white",
+        "bold": false
+      },
+      "minecraft:enchantment_glint_override": false,
+      "minecraft:enchantments": {
+        "goi_tinkerspack:tinkers_lock": 1,
+        "goi_tinkerspack:broken_state": 1
+      },
+      "minecraft:custom_data": {
+        "goi_item_type": "tool",
+        "goi_tool_type": "axe",
+        "goi_variant": "stone_axe_head_stone_tool_binding_stone_tool_handle",
+        "goi_tier": "stone",
+        "smithed": {
+          "ignore": {
+            "functionality": 1,
+            "crafting": 1
+          }
+        },
+        "goi_head_material": "stone",
+        "goi_binding_material": "stone",
+        "goi_handle_material": "stone"
+      },
+      "minecraft:item_model": "minecraft:knowledge_book",
+      "minecraft:custom_model_data": {
+        "strings": [
+          "goi_tinkerspack.stone_axe_head_stone_tool_binding_stone_tool_handle"
+        ]
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:max_damage": 131,
+      "minecraft:damage": 0,
+      "minecraft:attribute_modifiers": [
+        {
+          "type": "minecraft:attack_damage",
+          "id": "goi_tinkerspack:axe_attack_damage",
+          "amount": 7.0,
+          "operation": "add_value",
+          "slot": "mainhand"
+        },
+        {
+          "type": "minecraft:attack_speed",
+          "id": "goi_tinkerspack:axe_attack_speed",
+          "amount": -3.1,
+          "operation": "add_value",
+          "slot": "mainhand"
+        }
+      ],
+      "minecraft:lore": [
+        {
+          "translate": "goi_tinkerspack.item.stone_axe_head_stone_tool_binding_stone_tool_handle.lore_1",
+          "fallback": "stone axe head, stone binding, stone handle."
+        }
+      ],
+      "minecraft:tool": {
+        "default_mining_speed": 1.0,
+        "damage_per_block": 1,
+        "rules": [
+          {
+            "blocks": "#minecraft:mineable/axe",
+            "correct_for_drops": true,
+            "speed": 4.0
+          }
+        ]
+      }
+    }
+  }
+}

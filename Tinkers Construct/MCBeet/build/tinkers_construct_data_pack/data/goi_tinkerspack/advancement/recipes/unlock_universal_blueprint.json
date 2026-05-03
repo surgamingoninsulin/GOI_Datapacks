@@ -1,0 +1,35 @@
+{
+  "criteria": {
+    "get_paper": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:paper"
+          }
+        ]
+      }
+    },
+    "get_blue_dye": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:blue_dye"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "get_paper",
+      "get_blue_dye"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "goi_tinkerspack:datapack_items/universal_blueprint"
+    ]
+  }
+}

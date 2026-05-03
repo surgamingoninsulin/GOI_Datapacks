@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:dead_coral_fans",
+      "required": false
+    },
+    {
+      "id": "#minecraft:dead_coral_plants",
+      "required": false
+    }
+  ]
+}

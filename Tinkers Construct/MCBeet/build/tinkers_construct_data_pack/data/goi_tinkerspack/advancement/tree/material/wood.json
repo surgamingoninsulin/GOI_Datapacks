@@ -1,0 +1,37 @@
+{
+  "parent": "goi_tinkerspack:tree/item/universal_blueprint_obtain",
+  "criteria": {
+    "get_universal_blueprint": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:barrier",
+            "components": {
+              "minecraft:custom_data": {
+                "goi_item_type": "blueprint",
+                "goi_blueprint_type": "universal"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "get_planks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:planks"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "get_universal_blueprint",
+      "get_planks"
+    ]
+  ]
+}

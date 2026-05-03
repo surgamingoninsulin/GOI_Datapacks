@@ -1,0 +1,10 @@
+{
+  "block.barrel.open": {
+    "replace": true,
+    "sounds": []
+  },
+  "block.barrel.close": {
+    "replace": true,
+    "sounds": []
+  }
+}

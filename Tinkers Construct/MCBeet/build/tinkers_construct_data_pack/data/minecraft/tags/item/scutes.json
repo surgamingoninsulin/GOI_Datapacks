@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "minecraft:armadillo_scute",
+      "required": false
+    },
+    {
+      "id": "minecraft:turtle_scute",
+      "required": false
+    }
+  ]
+}

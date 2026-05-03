@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:frog",
+      "required": false
+    },
+    {
+      "id": "minecraft:axolotl",
+      "required": false
+    }
+  ]
+}

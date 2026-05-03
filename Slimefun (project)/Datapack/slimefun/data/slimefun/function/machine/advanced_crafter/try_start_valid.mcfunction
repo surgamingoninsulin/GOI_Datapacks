@@ -1,0 +1,2 @@
+execute positioned ~0.5 ~0.1 ~0.5 if entity @e[type=minecraft:marker,tag=sf.machine,distance=..0.15] run tellraw @s [{"text":"[Slimefun] ","color":"gold"},{"text":"Machine busy: wait for current craft to complete.","color":"yellow"}]
+execute positioned ~0.5 ~0.1 ~0.5 unless entity @e[type=minecraft:marker,tag=sf.machine,distance=..0.15] run function slimefun:machine/advanced_crafter/match_and_start

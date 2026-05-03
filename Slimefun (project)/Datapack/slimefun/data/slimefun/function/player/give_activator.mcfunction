@@ -1,0 +1,2 @@
+give @s minecraft:stick[minecraft:custom_name='{"text":"Slimefun Activator","color":"aqua","italic":false}',minecraft:lore=['{"text":"Right-click while standing on a machine controller.","color":"gray","italic":false}','{"text":"Used for Slimefun A0.0.1 machine activation.","color":"dark_gray","italic":false}'],minecraft:custom_data={slimefun:{activator:1b}}] 1
+tellraw @s [{"text":"[Slimefun] ","color":"gold"},{"text":"Activator granted.","color":"green"}]

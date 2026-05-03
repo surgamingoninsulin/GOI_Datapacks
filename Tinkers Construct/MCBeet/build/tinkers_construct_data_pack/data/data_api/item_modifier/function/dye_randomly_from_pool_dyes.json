@@ -1,0 +1,156 @@
+[
+  {
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/white"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0625
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/orange"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0625
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/magenta"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0625
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/light_blue"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0625
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/yellow"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0625
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/lime"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0625
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/pink"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0625
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/gray"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0625
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/light_gray"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0625
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/cyan"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0625
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/purple"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0625
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/blue"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0625
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/brown"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0625
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/green"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0625
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/red"
+  },
+  {
+    "conditions": [
+      {
+        "condition": "minecraft:random_chance",
+        "chance": 0.0625
+      }
+    ],
+    "function": "minecraft:reference",
+    "name": "data_api:function/set_color/black"
+  }
+]

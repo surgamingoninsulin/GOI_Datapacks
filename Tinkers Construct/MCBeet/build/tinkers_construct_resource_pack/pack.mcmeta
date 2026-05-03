@@ -1,0 +1,30 @@
+{
+  "id": "goi_tinkerspack_resourcepack",
+  "pack": {
+    "description": "GOI Tinkerspack Resourcepack (MC 1.21.11)",
+    "pack_format": 75,
+    "min_format": [
+      75,
+      0
+    ],
+    "max_format": [
+      75,
+      0
+    ]
+  },
+  "overlays": {
+    "entries": [
+      {
+        "directory": "26",
+        "min_format": [
+          84,
+          0
+        ],
+        "max_format": [
+          84,
+          0
+        ]
+      }
+    ]
+  }
+}

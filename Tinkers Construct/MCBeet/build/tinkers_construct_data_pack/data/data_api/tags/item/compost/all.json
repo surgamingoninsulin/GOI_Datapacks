@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#data_api:compost/30",
+      "required": false
+    },
+    {
+      "id": "#data_api:compost/50",
+      "required": false
+    },
+    {
+      "id": "#data_api:compost/65",
+      "required": false
+    },
+    {
+      "id": "#data_api:compost/85",
+      "required": false
+    },
+    {
+      "id": "#data_api:compost/100",
+      "required": false
+    }
+  ]
+}

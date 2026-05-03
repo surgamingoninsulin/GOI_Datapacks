@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "minecraft:bubble_coral_block",
+      "required": false
+    },
+    {
+      "id": "minecraft:brain_coral_block",
+      "required": false
+    },
+    {
+      "id": "minecraft:fire_coral_block",
+      "required": false
+    },
+    {
+      "id": "minecraft:horn_coral_block",
+      "required": false
+    },
+    {
+      "id": "minecraft:tube_coral_block",
+      "required": false
+    },
+    {
+      "id": "newworld:glowing_coral_cyan_block",
+      "required": false
+    },
+    {
+      "id": "newworld:glowing_coral_lime_block",
+      "required": false
+    },
+    {
+      "id": "newworld:glowing_coral_orange_block",
+      "required": false
+    }
+  ]
+}

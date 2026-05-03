@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_transmute",
+  "category": "equipment",
+  "group": "goi_tinkerspack:repair_pickaxe",
+  "input": "minecraft:iron_pickaxe",
+  "material": "minecraft:test_block",
+  "result": {
+    "id": "minecraft:iron_pickaxe",
+    "components": {
+      "minecraft:damage": 0
+    }
+  }
+}

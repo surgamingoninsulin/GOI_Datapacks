@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "@",
+    "P"
+  ],
+  "key": {
+    "@": "#minecraft:planks",
+    "P": "minecraft:barrier"
+  },
+  "result": {
+    "id": "minecraft:jigsaw",
+    "components": {
+      "minecraft:item_name": {
+        "translate": "goi_tinkerspack.item.wooden_tool_binding.name",
+        "fallback": "Wooden Pickaxe Binding",
+        "color": "white",
+        "bold": false
+      },
+      "minecraft:enchantment_glint_override": false,
+      "minecraft:rarity": "common",
+      "minecraft:max_stack_size": 64,
+      "minecraft:custom_data": {
+        "goi_item_type": "tool_part",
+        "goi_tool_type": "pickaxe",
+        "goi_part_type": "binding",
+        "goi_material": "wood",
+        "smithed": {
+          "ignore": {
+            "functionality": 1,
+            "crafting": 1
+          }
+        }
+      },
+      "minecraft:item_model": "minecraft:jigsaw",
+      "minecraft:custom_model_data": {
+        "strings": [
+          "goi_tinkerspack.wooden_tool_binding"
+        ]
+      },
+      "minecraft:lore": [
+        {
+          "translate": "goi_tinkerspack.item.wooden_tool_binding.lore_1",
+          "fallback": "A simple wooden binding for a pickaxe."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": "",
+    "icon": {
+      "components": {
+        "profile": "GenMode"
+      },
+      "id": "minecraft:player_head"
+    },
+    "show_toast": false,
+    "title": "GenMode"
+  },
+  "parent": "global:root"
+}

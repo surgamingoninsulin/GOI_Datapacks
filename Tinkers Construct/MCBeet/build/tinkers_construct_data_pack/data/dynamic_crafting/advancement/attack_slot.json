@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "attack_slot": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:interaction",
+          "nbt": "{Tags:[\"dynamic_crafting.slot.hitbox\"]}"
+        }
+      }
+    }
+  }
+}

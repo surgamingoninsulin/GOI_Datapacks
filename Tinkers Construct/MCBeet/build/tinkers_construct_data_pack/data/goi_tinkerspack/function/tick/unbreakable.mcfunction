@@ -1,0 +1,1 @@
+execute as @a if data entity @s SelectedItem{components:{"minecraft:custom_data":{goi_item_type:"tool"},"minecraft:enchantments":{"goi_tinkerspack:unbreakable":1}}} run item modify entity @s weapon.mainhand goi_tinkerspack:modifier/unbreakable_full_durability

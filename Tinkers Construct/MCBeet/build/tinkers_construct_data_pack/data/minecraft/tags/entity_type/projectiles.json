@@ -1,0 +1,65 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:arrows",
+      "required": false
+    },
+    {
+      "id": "#minecraft:fireballs",
+      "required": false
+    },
+    {
+      "id": "#minecraft:potions",
+      "required": false
+    },
+    {
+      "id": "#minecraft:wind_charges",
+      "required": false
+    },
+    {
+      "id": "minecraft:egg",
+      "required": false
+    },
+    {
+      "id": "minecraft:ender_pearl",
+      "required": false
+    },
+    {
+      "id": "minecraft:evoker_fangs",
+      "required": false
+    },
+    {
+      "id": "minecraft:experience_bottle",
+      "required": false
+    },
+    {
+      "id": "minecraft:eye_of_ender",
+      "required": false
+    },
+    {
+      "id": "minecraft:firework_rocket",
+      "required": false
+    },
+    {
+      "id": "minecraft:fishing_bobber",
+      "required": false
+    },
+    {
+      "id": "minecraft:llama_spit",
+      "required": false
+    },
+    {
+      "id": "minecraft:shulker_bullet",
+      "required": false
+    },
+    {
+      "id": "minecraft:snowball",
+      "required": false
+    },
+    {
+      "id": "minecraft:trident",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:piglins",
+      "required": false
+    },
+    {
+      "id": "#minecraft:skeletons",
+      "required": false
+    },
+    {
+      "id": "#minecraft:villagers",
+      "required": false
+    },
+    {
+      "id": "#minecraft:zombies",
+      "required": false
+    },
+    {
+      "id": "minecraft:armor_stand",
+      "required": false
+    },
+    {
+      "id": "minecraft:evoker",
+      "required": false
+    },
+    {
+      "id": "#minecraft:horses",
+      "required": false
+    },
+    {
+      "id": "minecraft:illusioner",
+      "required": false
+    },
+    {
+      "id": "minecraft:pillager",
+      "required": false
+    },
+    {
+      "id": "minecraft:wolf",
+      "required": false
+    }
+  ]
+}

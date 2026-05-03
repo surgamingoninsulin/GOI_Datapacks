@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:glass_crafting_materials",
+      "required": false
+    },
+    {
+      "id": "#minecraft:glass_panes",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "criteria": {
+    "crafting_output": {
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": "{crafting_output: {}}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "equipped_item": {
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": "{item_commands: [{trigger: \"equipped_item\"}]}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "fish_bucket": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:fish_buckets"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "using_item": {
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "minecraft:custom_data": "{item_commands: [{trigger: \"using_item\"}]}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "crafting_output",
+      "equipped_item",
+      "fish_bucket",
+      "using_item"
+    ]
+  ],
+  "rewards": {
+    "function": "data_api:advancement/inventory_changed/custom_data"
+  }
+}

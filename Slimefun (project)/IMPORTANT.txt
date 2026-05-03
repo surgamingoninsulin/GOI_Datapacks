@@ -1,0 +1,12 @@
+Important: // A = ALPHA
+    - datapack and recourcepack name is Slimefun
+    - version is A0.0.1
+    - datapack must be version 94
+    - resourcepack must be version 75
+    - this is for minecraft version is 1.21.11 and above ! not below!
+
+plan for the datapack...
+    - the plan is to make slime fun like crafting in minecraft for crating with custom items.
+    with the like how its done within slinefun 4 plugin but then 100% in datapack!
+    - not with the difficulty like the plugin just like only the crafting with custom items we need diffrent structures for diffrent crafting mechanics liek a advanced smeltery, advanced crafter (enchanced cafting in  slimefun 4 plugin)
+    

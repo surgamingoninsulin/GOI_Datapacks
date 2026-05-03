@@ -1,0 +1,81 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#minecraft:enchantable/armor",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/bow",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/chest_armor",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/crossbow",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/durability",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/equippable",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/fire_aspect",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/fishing",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/foot_armor",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/head_armor",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/leg_armor",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/mace",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/mining",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/mining_loot",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/sharp_weapon",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/sword",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/trident",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/vanishing",
+      "required": false
+    },
+    {
+      "id": "#minecraft:enchantable/weapon",
+      "required": false
+    }
+  ]
+}
